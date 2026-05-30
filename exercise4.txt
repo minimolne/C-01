@@ -1,0 +1,26 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter first number: ");
+        int a = Convert.ToInt32(Console.ReadLine()); // Use ToInt32 to convert string to Integer from Console.ReadLine
+        
+        Console.Write("Enter second number: ");
+        int b = Convert.ToInt32(Console.ReadLine()); // Use ToInt32 to convert string to Integer from Console.ReadLine
+        
+        Console.Write("Enter third number: ");
+        int c = Convert.ToInt32(Console.ReadLine()); // Use ToInt32 to convert string to Integer from Console.ReadLine
+        
+        int max = a, min = a;
+        
+        if (b > max) max = b;
+        if (c > max) max = c;
+        
+        if (b < min) min = b;
+        if (c < min) min = c;
+        
+        Console.WriteLine($"Max: {max}, Min: {min}");
+    }
+}

@@ -1,0 +1,18 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter first number: ");
+        int num1 = Convert.ToInt32(Console.ReadLine()); // Use ToInt32 to convert string to integer from Console.ReadLine
+        
+        Console.Write("Enter second number: ");
+        int num2 = Convert.ToInt32(Console.ReadLine()); // Use ToInt32 to convert string to integer from Console.ReadLine
+        
+        if (num1 > num2)
+            Console.WriteLine($"Max: {num1}, Min: {num2}");
+        else
+            Console.WriteLine($"Max: {num2}, Min: {num1}");
+    }
+}
